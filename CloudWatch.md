@@ -17,5 +17,5 @@
 * Use Synthetics to monitor complete transactions for broken or dead links, step by step task completions, page load errors, load latencies for UI assets, and more complex wizard flows, or checkout flows.
   * Canaries are configurable scripts that follow the same routes and perform the same actions as a customer. They give you an outside-in view of your customers’ experiences, and your service’s availability from their point of view.
 * Contributor Insights => Pinpoint outliers, find the heaviest traffic patterns, and rank the top processes affecting your system or application performance.
-
+* Cross-account cross-region log is also supported
 
