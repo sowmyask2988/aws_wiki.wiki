@@ -1,5 +1,6 @@
 * Use CloudTrail to meet your governance, compliance, and auditing needs for your AWS accounts.
 * Continuously log your AWS account activity
+
 Steps
 1. Capture => Record activity in AWS services as AWS CloudTrail events
 2. Store => AWS CloudTrail delivers events to the AWS CloudTrail console, Amazon S3 buckets, and optionally Amazon CloudWatch Logs
