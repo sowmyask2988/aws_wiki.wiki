@@ -13,6 +13,7 @@ Benefits and features
 * With Amazon CloudWatch Events integration, you can define workflows that notify you when specific events are detected in your log activity.
 * You can discover and troubleshoot security and operational issues by capturing an ongoing record of activity and changes in your AWS account. You can use AWS CloudTrail Insights to detect unusual activity in your account.
 
+
 * **Event history** shows you the last 90 days of events related to creation, modification, or deletion of resources (such as IAM users or Amazon EC2 instances) in your AWS account.
 * AWS **CloudTrail Insights** helps AWS users identify and respond to unusual activity associated with write API calls by analyzing CloudTrail management events.
 * Trails are used to deliver the events to S3/CloudWatch
