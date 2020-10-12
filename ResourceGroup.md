@@ -1,1 +1,0 @@
-* To organize AWS resource into groups, tag resources using virtually any criteria and manage, monitor & automate tasks on grouped resources.  
