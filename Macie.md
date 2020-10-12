@@ -1,1 +1,0 @@
-* Fully Managed data security and data privacy service that uses ML and pattern matching to discover, classify an help you protect your sensitive data in **S3**
