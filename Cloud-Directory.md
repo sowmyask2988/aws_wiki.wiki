@@ -1,0 +1,1 @@
+* To store applications specific objects with multiple relationships and schemas. 
