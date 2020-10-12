@@ -1,1 +1,0 @@
-* This enables to download AWS security and compliance docs such as ISO certificate and SOC reports
