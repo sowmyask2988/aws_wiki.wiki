@@ -1,1 +1,0 @@
-* Securely encrypt, store and retrieve credentials for your databases and other services.
