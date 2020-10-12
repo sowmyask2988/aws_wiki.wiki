@@ -1,0 +1,27 @@
+* **Autoscaling**
+  * To scale application using cloudwatch
+* **Chatbot**
+  * Process SNS notification and forwards to slack or Amazon Chime chat room
+* **Cloudformation**
+  * To create and provision AWS infrastructure deployments predictably and repeatedly
+* **CloudTrail**
+  * To administrator who used AWS resources(IP address)
+* **CloudWatch**
+  * Provides a reliable, scalable and flexible monitoring solution that you can start using
+* **CLI**
+  * To interact with AWS resources using shell
+* **Compute Optimizer**
+  * Helps to reduce cost and improve performance by using ML to analyze historical utilization metrics
+* **Config**
+  * Provides a detailed view of the resources associated to account
+* **Control Tower**
+  * Service that enables to enforce & manage governance rules of security, operation & compliance
+* **Data Lifecycle Manager**
+  * Mange Life cycle of resources
+* **Health**
+  * Provides personalized information about events that can affect infrastructure, guides through scheduled charges and accelerates the troubleshooting of issues that affect AWS resources and account
+* **License Manager**
+  * Streamlines the process of bringing software vendor licenses to the cloud
+* **OpsWorks**
+  * 
+ 
