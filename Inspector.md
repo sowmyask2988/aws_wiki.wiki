@@ -1,1 +1,0 @@
-* Inspector is a security vulnerability assessment services that help improve the security and compliance of AWS resources
