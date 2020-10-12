@@ -1,4 +1,5 @@
-This is Global Service
+* This is Global Service
+* Manages access to AWS services
 
 * **Inline Policy** -> Attached to particular User/Group.
 * **Access advisor** shows the service permissions granted to this group and when those services were last accessed.
