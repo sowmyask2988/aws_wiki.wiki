@@ -1,0 +1,1 @@
+* Helps to identify unexpected and potentially unauthorized or malicious activity in AWS environments
