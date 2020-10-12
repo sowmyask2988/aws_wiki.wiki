@@ -1,0 +1,2 @@
+* Makes it easy to analyze, Investigate and quickly identify the root cause of security findings and suspicious activities
+* Detective automatically collects log data from AWS resources and uses ML, statistical analysis and graph theory to help visualize and conduct faster and more effective security investigations
