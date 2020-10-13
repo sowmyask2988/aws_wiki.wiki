@@ -8,7 +8,7 @@
   * File storage for EC2
 * **FSX**
   * Provides fully managed 3rd party file systems with native compatibility & feature sets for workloads
-  * Two types **FSX for Luster and Windows file server**
+  * Two types **FSX for Lustre and Windows file server**
 * **S3 Glacier**   
   * Storage for infrequently used data
 * **Snowball**
