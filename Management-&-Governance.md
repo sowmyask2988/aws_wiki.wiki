@@ -23,5 +23,17 @@
 * **License Manager**
   * Streamlines the process of bringing software vendor licenses to the cloud
 * **OpsWorks**
-  * 
- 
+  * Provides a simple and flexible way to create & manage stacks and application
+* **Organizations**
+  * It is an account management service that lets you consolidate multiple AWS accounts into an organization that you can create and centrally manage 
+ * **Service Quotes**
+  * Limits on AWS resources
+* **Systems Manager**
+  * To organize, monitor & automate management tasks on AWS resources
+* **Tools for Powershell**
+  * SDK's(modules)
+* **Trusted Advisor**
+  * Online tool that provides real time guidance to help to provision resources following AWS best practices
+* **Well Architected Tool**
+  * To review workloads against AWS architectural best practices.
+  * It measures the workload and provides recommendations on how to improve architecture 
