@@ -34,3 +34,10 @@
 ***
 * An **elastic network interface(ENI)** is a virtual network interface that can include the following attributes: a primary private IPv4 address, one or more secondary private IPv4 addresses, one Elastic IP address per private IPv4 address, one public IPv4 address which can be auto-assigned to the network interface for eth0 when you launch an instance, one or more IPv6 addresses, one or more security groups, a MAC address, a source/destination check flag, a description
 * A **carrier gateway** serves two purposes. It allows inbound traffic from a carrier network in a specific location, and it allows outbound traffic to the carrier network and the internet. There is no inbound connection configuration from the internet to a Wavelength Zone through the carrier gateway. A carrier gateway provides connectivity to the carrier network for resources in a Wavelength VPC.
+* Bridge VPC & on-site IT infrastructure with AWS site-to-site VPN
+* Amazon reserves 1st 4 IP address and last 1 IP address of every subnet for IP network
+* **ACL** operates at subnet level and are stateless
+* VPN can span AZ
+* Subnets should be same AZ
+* peered VPC should have non overlapping IP rages
+* Transitive peering is not supported(VPC A and B are connected, B and C are connected. But A and C are not connected)
