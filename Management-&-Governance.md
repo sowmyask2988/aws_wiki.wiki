@@ -1,6 +1,11 @@
 * **Autoscaling**
   * To scale application using cloudwatch
+  * It monitors application & automatically adjust the capacity to maintain steady predictable performance at lowest possible cost.
+  * EC2, EC2 Spot fleets, ECS, DynamoDB, Aurora
+  * Predictive scaling for EC2(analysis previous traffic)
 * **Chatbot**
+  * It is an interactive agent that makes it easy to monitor and interact with AWS resources in Slack or Amazon Chime
+  * We can receive alerts, run commands(read only) to return diagnostic information invoke AWS Lambda to create a support cases
   * Process SNS notification and forwards to slack or Amazon Chime chat room
 * **Cloudformation**
   * To create and provision AWS infrastructure deployments predictably and repeatedly
