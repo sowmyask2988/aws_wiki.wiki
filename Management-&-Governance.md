@@ -32,7 +32,7 @@
   * Provides a simple and flexible way to create & manage stacks and application
 * **Organizations**
   * It is an account management service that lets you consolidate multiple AWS accounts into an organization that you can create and centrally manage 
- * **Service Quotes**
+* **Service Quotes**
   * Limits on AWS resources
 * **Systems Manager**
   * To organize, monitor & automate management tasks on AWS resources
