@@ -10,8 +10,6 @@
 * **Launch Wizard** => This will automatically create a VPC, subnets, Endpoints, NAT GateWay, two Route Tables(private and public), Internet GateWay, ACL, SG, 
 * (*)  in Network ACL is catch-all rule in case it doesn't match any above rules
 * **Endpoint Service** => Associating with Load Balancers, Other AWS principals can create a connection from their VPC to your endpoint service using an interface VPC endpoint.
-* **VPC peering** connection between two VPCs that enables you to route traffic between them privately. Instances in either VPC can communicate with each other as if they are within the same network.
-* **Transient Gateway** => Gateway between two VPCs
 * **AWS Outposts** offers you the same AWS hardware infrastructure, services, APIs, and tools to build and run your applications on premises and in the cloud.
 * While creating VPC
   * VPC will be created
@@ -20,9 +18,8 @@
   * Internet GateWay has tobe created
   * Network ACL will be created with 100 allow, * Deny
   * SG will not be created
-* VPC peering - Connecting one VPC to another like there in same VPC
-* A Transit Gateway (TGW) is a network transit hub that interconnects attachments (VPCs and VPNs) within the same account or across accounts.
-* A carrier gateway provides connectivity to the carrier network for resources in a Wavelength VPC.
+* **VPC peering** - Connecting one VPC to another like there in same VPC. **VPC peering** connection between two VPCs that enables you to route traffic between them privately. Instances in either VPC can communicate with each other as if they are within the same network.
+* A **Transit Gateway (TGW)** is a network transit hub that interconnects attachments (VPCs and VPNs) within the same account or across accounts. Gateway between two VPCs
 * VPC Flow Logs => Sends log to CloudWatch, S3 for accept, reject and all traffic flow in VPC
 * VPC can't be shared but can be connected with peering but subnets can be shared with different accounts
 ***
@@ -36,4 +33,4 @@
 
 ***
 * An **elastic network interface(ENI)** is a virtual network interface that can include the following attributes: a primary private IPv4 address, one or more secondary private IPv4 addresses, one Elastic IP address per private IPv4 address, one public IPv4 address which can be auto-assigned to the network interface for eth0 when you launch an instance, one or more IPv6 addresses, one or more security groups, a MAC address, a source/destination check flag, a description
-* A **carrier gateway** serves two purposes. It allows inbound traffic from a carrier network in a specific location, and it allows outbound traffic to the carrier network and the internet. There is no inbound connection configuration from the internet to a Wavelength Zone through the carrier gateway. 
+* A **carrier gateway** serves two purposes. It allows inbound traffic from a carrier network in a specific location, and it allows outbound traffic to the carrier network and the internet. There is no inbound connection configuration from the internet to a Wavelength Zone through the carrier gateway. A carrier gateway provides connectivity to the carrier network for resources in a Wavelength VPC.
