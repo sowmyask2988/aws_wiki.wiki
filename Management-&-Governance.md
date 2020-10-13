@@ -15,6 +15,7 @@
   * Provides a reliable, scalable and flexible monitoring solution that you can start using
 * **CLI**
   * To interact with AWS resources using shell
+  * With just one tool to download & configure, you can control multiple AWS services & automate them through scripts
 * **Compute Optimizer**
   * Helps to reduce cost and improve performance by using ML to analyze historical utilization metrics
 * **Config**
