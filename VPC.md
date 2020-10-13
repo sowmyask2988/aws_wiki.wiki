@@ -5,7 +5,7 @@
 * A **route table** contains a set of rules, called routes , that are used to determine where network traffic from your VPC is directed.
 * An **internet gateway** is a horizontally scaled, redundant, and highly available VPC component that enables communication between your VPC and the internet. One VPC will have one IGW
 * A **NAT device** has an Elastic IP address and is connected to the internet through an internet gateway. This is used to connect private subnet with Internet
-* **(NAT) instance** in a public subnet in your VPC to enable instances in the private subnet to initiate outbound IPv4 traffic to the internet or other AWS services, but prevent the instances from receiving inbound traffic initiated by someone on the internet. 
+* **NAT instance** in a public subnet in your VPC to enable instances in the private subnet to initiate outbound IPv4 traffic to the internet or other AWS services, but prevent the instances from receiving inbound traffic initiated by someone on the internet. 
 * An **egress-only internet gateway** is for use with IPv6 traffic only. To enable outbound-only internet communication over IPv4, use a NAT gateway instead.
 * **Launch Wizard** => This will automatically create a VPC, subnets, Endpoints, NAT GateWay, two Route Tables(private and public), Internet GateWay, ACL, SG, 
 * (*)  in Network ACL is catch-all rule in case it doesn't match any above rules
@@ -19,7 +19,6 @@
   * Network ACL will be created with 100 allow, * Deny
   * SG will not be created
 * **VPC peering** - Connecting one VPC to another like there in same VPC. **VPC peering** connection between two VPCs that enables you to route traffic between them privately. Instances in either VPC can communicate with each other as if they are within the same network.
-* A **Transit Gateway (TGW)** is a network transit hub that interconnects attachments (VPCs and VPNs) within the same account or across accounts. Gateway between two VPCs
 * VPC Flow Logs => Sends log to CloudWatch, S3 for accept, reject and all traffic flow in VPC
 * VPC can't be shared but can be connected with peering but subnets can be shared with different accounts
 ***
@@ -41,3 +40,9 @@
 * Subnets should be same AZ
 * peered VPC should have non overlapping IP rages
 * Transitive peering is not supported(VPC A and B are connected, B and C are connected. But A and C are not connected)
+* **Transit Gateway (TGW)**
+  * It is a network transit hub that interconnects attachments (VPCs and VPNs) within the same account or across accounts.
+  * Gateway between two VPCs
+  * It acts as a cloud router each new connection is only made once
+  * Inter region peering encrypts all traffic
+  * Multicast support distributes the same content to multiple specific destinations
