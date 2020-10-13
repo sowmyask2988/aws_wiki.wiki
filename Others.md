@@ -1,6 +1,7 @@
-* Availability Zone
-* Region
-* Endpoint
+* Availability Zone => Data Center
+* Region => Multiple AZ's
+* Endpoint => Edgepoints
+* AZ > EP > R (In numbers)
 * ARN
   * arn:aws:s3:::copy-bucket-123
   * arn:aws:rds:us-east-1:626713779924:subgrp:default-vpc-cf9ac4b5
