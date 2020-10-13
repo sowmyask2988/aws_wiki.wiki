@@ -29,6 +29,7 @@
   * Lambda@Edge
     * Will use CloudFront to call Lambda Functions
     * On deploy a new version of this function will be published with the above trigger and replicated across all available AWS regions.
+    * Triggers on Origin Request, Origin Response, Viewer Request, Viewer Response 
   * Test
 
 * Layers
@@ -40,3 +41,12 @@
   * AWS Step Functions is an orchestration service that lets you connect your Lambda functions into serverless workflows, called state machines.
   * Build long-running workflows for IT automation and human-approval use cases, or create high-volume short-duration workflows for streaming data processing and ingestion
   * Chaning, Try-Catch, Parallel, Branching
+
+* It is charged for every 100ms of code execution
+* Stateless
+* It can be executed between 1s to 15min
+* Regional Service
+* LAMBDA@Edge with cloudfront is Global
+* Max Retry attempts is 2 
+* DLQ(Dead Letter Queue) => uses SQS, SNS
+* Max age of event is 6hr => Max time to keep unprocessed event in queue
