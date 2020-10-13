@@ -47,3 +47,12 @@
 * sc1 => Lowest cost cold HDD for less frequently accessed data
 * EBS-optimized instance: Enables EC2 to fully use the IOP's provisioned on an EBS volume
 * EBS-multi-attach(with io1)=> To allow a volume to be concurrently attached to upto 16Nitro based EC2 instances within same AZ
+
+
+# AWS Backup
+* Snapshots => EBS, RDS, Storage Gateway
+* Backups => EC2, DynamoDB, EFS
+* Incremental Backups
+* Backup plan => policy expression that defines when & how to backup AWS services
+* Data Lifecycle Manager
+* Backup Vault => It is a logical backup container for recovery points
