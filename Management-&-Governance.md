@@ -34,8 +34,11 @@
   * Account factory => Automates provisioning of a new accounts in orgaization
 * **Data Lifecycle Manager**
   * Mange Life cycle of resources
-* **Health**
+* **Health/Personal Health Dashboard**
   * Provides personalized information about events that can affect infrastructure, guides through scheduled charges and accelerates the troubleshooting of issues that affect AWS resources and account
+  * provides alerts & remediation guidance when AWS is experiencing events that may impact you
+  * EX: The event of lost EBS volume associated with one of EC2 you would gain quick visibility into the status of specific service you are using, helping save precious time troubleshooting to determine root cause
+  * Level of architecture support => Developer, Business, Enterprise
 * **License Manager**
   * Streamlines the process of bringing software vendor licenses to the cloud
   * It makes easier to manage software licenses from software vendors
@@ -49,11 +52,26 @@
   * OpsWorks stacks is a application & server management service
   * Charged based on number of nodes & EC2 hourly based
 * **Organizations**
-  * It is an account management service that lets you consolidate multiple AWS accounts into an organization that you can create and centrally manage 
+  * It is an account management service that lets you consolidate multiple AWS accounts into an organization that you can create and centrally manage
+  * Single payment method(master account)
 * **Service Quotes**
   * Limits on AWS resources
 * **Systems Manager**
   * To organize, monitor & automate management tasks on AWS resources
+  * GroupResources => Visualize data => take action
+  * AppConfig => Helps to deploy application configuration in a managed & monitored way just like code deployments, but without need to deploy the code if a configuration value changes
+  * Run Command => Provides secure remote management of instances at scale without SSH
+  * Session Manager => Browser based interactive shell & CLI for managing window & Linux EC2 instance
+  * Patch Manager => Automation
+  * Maintenance window
+  * Inventory
+  * Distributor
+  * Insights Dashboard
+  * State Manager
+  * Explores
+  * Parameter store => To store passwords
+  * Resource Group
+  * OpsCenter
 * **Tools for Powershell**
   * SDK's(modules)
 * **Trusted Advisor**
@@ -61,9 +79,20 @@
 * **Well Architected Tool**
   * To review workloads against AWS architectural best practices.
   * It measures the workload and provides recommendations on how to improve architecture
+  * 5 pillers of well architected
+    * Operation excellence
+    * Security
+    * Reliability
+    * Performance Efficiency
+    * Cost optimization
+  * Workload is a collection of resources & code that makeup a cloud application
 * **Console Mobile Application**
   * Allows to monitor resources through a dedicated dashboards & view configuration details, metrics & alarms of AWS services(in phones)
 * **AWS management console**
   * Everything you need to access & manage the AWS cloud-in one web interface
 * **AWS managed services(AMS)**
-  * AWS operates AWS infrastructure on behalf of enterprise customers & parters
+  * AWS operates AWS infrastructure on behalf of enterprise customers & partners
+* **Service Catalog**
+  * It allows organizations to create & manage catalogs of IT services that are approved for use on AWS
+  * Create cloudformation templates and defines relationships between resources & the parameters that the end user can plug in what they launch the product
+  * Portfolio is a collection of products 
