@@ -37,7 +37,8 @@
   * Database SQL query can be excuted using CLI, API without connected to database
   
 * RDS Multi-AZ
-  * For high availability and a more resilient DR strategy. 
+  * For high availability and a more resilient DR strategy.
+  * Automatic Failover
 
 * Database Performance Tuning
   * Quickly assess load on your DB and take faster action with an easy-to-use performance dashboard using RDS Performance Insights, at no additional cost.
@@ -77,9 +78,22 @@
 * Reserved instances
 * Proxies
   * Proxy makes applications more scalable, more transparent to database failures, and more secure.
+  * RDS proxy sits between application & RDB to efficiently manage connections to the DB & improve scalability of the application
 * Subnet groups
 * Parameter groups
 * Option groups
 * Custom Availability Zones
 * Events => Actions Taken Log
 * Event subscriptions
+
+
+* Custom Database Endpoints
+* Parallel query
+* Backtrack => move DB to prior point in time
+* Encryption
+* Global DB
+  * It is designed for globally distributed application allowing a single Aurora database to spam multiple AWS region
+* RDS can be chosen between 2 SSD backed storage options
+  * Optimized for high performance OLTP applications
+  * Cost effective general purpose
+* RDS on Outposts
