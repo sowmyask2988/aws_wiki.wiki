@@ -14,4 +14,5 @@
 * **SWF**
   * Simple WorkFlow Service
   * This used with Man power
+  * Amazon SWF as a fully-managed state tracker and task coordinator in the Cloud.
  
