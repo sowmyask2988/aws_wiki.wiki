@@ -2,7 +2,7 @@
   * Fully managed API integration service that is used to connect SAAS application to AWS services & securely transfer data.
   * It allows to manage & automate data transfer without need to write code
 * **EventBridge**
-  * Serverless event bus service that makes it easy to connect applications with data with verity of sources
+  * Serverless event bus service that makes it easy to connect applications with data with variety of sources
 * **MQ**
   * It is managed message broker service for Apache ActiveMQ that makes it easy to setup & operate message brokers in cloud
 * **SNS**

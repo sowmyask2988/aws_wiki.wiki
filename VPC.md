@@ -2,7 +2,7 @@
 * **VPC endpoint** — Enables you to privately connect your VPC to supported AWS services and VPC endpoint services powered by PrivateLink without requiring an internet gateway, NAT device, VPN connection, or AWS Direct Connect connection. Instances in your VPC do not require public IP addresses to communicate with resources in the service. Traffic between your VPC and the other service does not leave the Amazon network. Ex: S3, DynamoDB
 * AWS **PrivateLink** is a highly available, scalable technology that enables you to privately connect your VPC to supported AWS services
 * A **subnet** is a range of IP addresses in your VPC. 
-* A **route table** contains a set of rules, called routes , that are used to determine where network traffic from your VPC is directed.
+* A **route table** contains a set of rules called routes, that are used to determine where network traffic from your VPC is directed.
 * An **internet gateway** is a horizontally scaled, redundant, and highly available VPC component that enables communication between your VPC and the internet. One VPC will have one IGW
 * A **NAT device** has an Elastic IP address and is connected to the internet through an internet gateway. This is used to connect private subnet with Internet
 * **NAT instance** in a public subnet in your VPC to enable instances in the private subnet to initiate outbound IPv4 traffic to the internet or other AWS services, but prevent the instances from receiving inbound traffic initiated by someone on the internet. 

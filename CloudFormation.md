@@ -6,12 +6,12 @@
 * All the resources created via stack can be deleted at once
 * A **template** is a simple text file that describes a stack, a collection of AWS resources you want to deploy together as a group. In YAML or JSON
 * Six top-level sections: 
-1. AWSTemplateFormatVersion
-2. Description
-3. Parameters => Inputs required from User
-4. Mappings => Based on condition get the required values, Ex, Select AMI based on region
-5. Resources => The resources which needs tobe created
-6. Outputs => The output which gives info to User once Stack creation is complete
+  1. AWSTemplateFormatVersion
+  2. Description
+  3. Parameters => Inputs required from User
+  4. Mappings => Based on condition get the required values, Ex, Select AMI based on region
+  5. Resources => The resources which needs tobe created
+  6. Outputs => The output which gives info to User once Stack creation is complete
 * Exports => This is used to get input from other Stacks
 * AWS CloudFormation StackSets extends the functionality of stacks by enabling you to create, update, or delete stacks across multiple accounts and regions with a single operation.
 * A stack instance is a reference to a stack in a target account within a Region. 

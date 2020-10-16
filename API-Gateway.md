@@ -20,7 +20,7 @@ Types of API
 ***
 Features of API Gateway
 * Support for stateful (WebSocket) and stateless (HTTP and REST) APIs. 
-* Powerful, flexible authentication mechanisms, such as AWS Identity and Access Management policies, Lambda authorizer functions, and Amazon Cognito user pools. 
+* Powerful, flexible authentication mechanisms, such as AWS Identity and Access Management policies, Lambda authorizer functions and Amazon Cognito user pools. 
 * Canary release deployments for safely rolling out changes.(Canary release is a technique to reduce the risk of introducing a new software version in production by slowly rolling out the change to a small subset of users before rolling it out to the entire infrastructure and making it available to everybody)
 * Integration with AWS WAF for protecting your APIs against common web exploits.
 * Swagger => It is a industry standard way to document and design API's 
@@ -30,7 +30,7 @@ Features of API Gateway
 * A resource is a logical entity that an app can access through a resource path.(EX: /incomes)
 * A method corresponds to a REST API request that is submitted by the user of your API(EX: POST /incomes)
 * In a WebSocket API, the client and the server can both send messages to each other at any time. 
-* API deployment => A point-in-time snapshot of your API Gateway API. 
+* API deployment => A point-in-time snapshot of your API Gateway. 
 * API stage => A logical reference to a lifecycle state of your API (for example, 'dev', 'prod', 'beta', 'v2')
 * Edge-optimized API endpoint => Using Cloudfront
 * For HTTP proxy integration, API Gateway passes the entire request and response between the frontend and an HTTP backend. For Lambda proxy integration, API Gateway sends the entire request as input to a backend Lambda function. API Gateway then transforms the Lambda function output to a frontend HTTP response.

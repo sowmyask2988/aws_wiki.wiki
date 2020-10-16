@@ -6,11 +6,11 @@
 * **Snowmobile**
   * Moves upto 100PB of data in a 45 foot long shipping container
   * Use case => Data center shutdown
-* AWS Ops Hub
+* **AWS Ops Hub**
   * Graphical user interface that can be used to mange snowball devices(Windows, MAC)
-* Snowball Edge client
+* **Snowball Edge client**
   * Terminal application for Snowball edge that can be used to unlock, setup & administer device
-* S3 Adapter
+* **S3 Adapter**
 
 # Storage Gateway
 * It is a hybrid cloud storage service that gives op-premises access to virtually unlimited cloud storage.
