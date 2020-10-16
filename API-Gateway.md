@@ -35,7 +35,7 @@ Features of API Gateway
 * Edge-optimized API endpoint => Using Cloudfront
 * For HTTP proxy integration, API Gateway passes the entire request and response between the frontend and an HTTP backend. For Lambda proxy integration, API Gateway sends the entire request as input to a backend Lambda function. API Gateway then transforms the Lambda function output to a frontend HTTP response.
 * In REST APIs, proxy integration is most commonly used with a proxy resource, which is represented by a greedy path variable (for example, {proxy+}) combined with a catch-all ANY method.
-* + sign indicated whichever child resources are appended to it
+* (+) sign indicated whichever child resources are appended to it
 * API caching is available in REST API
 * In a Lambda non-proxy integration (also called a "custom integration"), you configure the way the parameters, headers, and body of the client's request are translated into the format that your backend Lambda function requires. And you configure the way the Lambda function output is translated back to the format that's required by the client. 
 * Integration point for method
