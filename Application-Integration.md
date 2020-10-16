@@ -12,5 +12,6 @@
 * **Step function**
   * To quickly build & run state machines to execute the steps of your applications in a reliable & scalable fashion.(In visual workflow)
 * **SWF**
+  * Simple WorkFlow Service
   * This used with Man power
  
