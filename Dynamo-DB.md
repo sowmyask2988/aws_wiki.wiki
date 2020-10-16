@@ -9,7 +9,7 @@
   * On-Demand
     * Will pay only for Read-Write, no cost for capacity
  
- * GSI
+* GSI
   * Global Secondary Indexes (GSI) allow you to query efficiently over any field (attribute) in your DynamoDB table.
   * GSIs can treat any table attribute as a key, even attributes not present in all items.
     
